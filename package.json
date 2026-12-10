@@ -1,0 +1,41 @@
+{
+  "name": "secure-task-manager-api",
+  "version": "1.0.0",
+  "description": "Secure Task Manager REST API with JWT and Google OAuth authentication, Express and MongoDB",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test --test-concurrency=1 \"tests/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "keywords": [
+    "express",
+    "jwt",
+    "passport",
+    "google-oauth",
+    "mongodb",
+    "security"
+  ],
+  "author": "Hakim Athamnia",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.22.3",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.4",
+    "passport": "^0.7.0",
+    "passport-google-oauth20": "^2.0.0",
+    "xss-clean": "^0.1.4"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^12.0.0",
+    "supertest": "^7.3.2"
+  }
+}
